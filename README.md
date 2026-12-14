@@ -4,7 +4,9 @@
 
 [LinkedIn](https://www.linkedin.com/in/dileepj/) · [Medium](https://medium.com/@dileep.ducs) · [LeetCode](https://leetcode.com/u/dileepducs/)
 
-I'm based in **Bengaluru, India**, with **11+ years in software engineering**. My experience spans 10+ years in native iOS development, 3 years on tvOS and 7 years in video streaming.
+Welcome to my page!
+
+I'm Dileep, a Senior Mobile Engineer from 🇮🇳 **Bengaluru, India**, with **11+ years of experience in software engineering**.
 
 At **JioCinema and JioHotstar**, I worked on live sports experiences for millions of viewers. During IPL 2023, I tuned bitrate switching and buffering to reduce playback interruptions. I also built a voting banner that let fans participate while watching live events.
 
