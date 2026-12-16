@@ -12,7 +12,7 @@ At **JioCinema and JioHotstar**, I worked on live sports experiences for million
 
 ## ✍️ What I'm working on
 
-- **Daily LeetCode practice** — I solve [LeetCode problems](https://leetcode.com/u/dileepducs/) in Swift every day and write about different approaches and their time and space complexity.
+- **Data Structures & Algorithms in Swift** — I solve [LeetCode problems](https://leetcode.com/u/dileepducs/) and document different approaches, performance trade-offs, and time and space complexity. [Explore my Swift solutions →](https://github.com/DileepDucs/DSA-in-Swift)
 - **Mobile system design** — I write about how apps handle challenges like resuming interrupted photo backups and keeping delivery locations up to date on unreliable networks.
 - **Generative AI & RAG** — I'm exploring retrieval-augmented generation in Python, from searching news articles to adding relevant passages to an LLM prompt.
 
